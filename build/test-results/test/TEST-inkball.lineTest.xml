@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="inkball.lineTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-03-12T07:49:23.006Z" hostname="HENRY" time="0.122">
-  <properties/>
-  <testcase name="testGetVectors()" classname="inkball.lineTest" time="0.065"/>
-  <testcase name="testDistance()" classname="inkball.lineTest" time="0.055"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
